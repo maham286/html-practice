@@ -1,0 +1,65 @@
+body{
+      text-align: center;
+            /* text ko left or right or center b kr sty hai  */
+        
+        
+}
+ 
+#Submit {
+    background-color: green;
+    color: white;
+    
+} 
+
+#Reset {
+    background-color: red;
+    color: white;
+} 
+
+#Submit:hover {
+    background-color: grey;
+}
+
+#Reset:hover {
+    background-color: darkred;
+}
+ 
+#Name{
+    background-color: blue;
+}
+ 
+#Email{
+    background-color: blue;
+}
+#Password{
+    background-color: blue;
+}
+
+button{
+    background-color:  rgb(0, 128, 0);
+    color: antiquewhite;
+    height: 40px;
+    width: 50px;
+    border-color: blueviolet;
+    border-right: 5px solid brown;
+    border-bottom: 5px solid brown;
+    border-top: 5px solid brown;
+    border-left: 5px solid brown;
+    border-radius: 8px;
+}
+
+button:hover{
+    background-color: blueviolet;
+}
+button:active {
+  background-color: #2e7031; /* green shade */
+  transform: scale(0.95);   /* thoda chhota ho jayega */
+}
+button:focus {
+  outline: 3px solid orange;
+  outline-offset: 2px;
+}
+
+#msg:hover{
+    background-color: aqua;
+}

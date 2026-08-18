@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web template</title>
+    <style>
+        body {
+            text-align: center;
+            margin: 0;
+        }
+        #head {
+            background-color: blue;
+            color: white;
+            margin: 0;
+            padding: 10px;
+        }
+        #head2 {
+            background-color: skyblue;
+            color: black;
+            margin: 0;
+            padding: 10px;
+        }
+        #td1 {
+            background-color: peachpuff;
+            height: 400px;
+            width: 50%;
+            font-size: 20px;
+            vertical-align: center;
+            padding: 17px;
+        }
+        #td2 {
+            background-color: lightyellow;
+            height: 400px;
+            width: 50%;
+            font-size: 20px;
+            vertical-align: top;
+            padding: 17px;
+        }
+        #name{
+            padding: 10px;
+        }
+        #email{
+            padding: 10px;
+        }
+        #services{
+            padding: 10px;
+        }
+
+#Submit {
+    background-color: green;
+    color: white;
+    padding: 8px;
+} 
+
+#Submit:hover {
+    background-color: darkgreen;
+}
+ 
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 30px;
+    }
+    .orange {
+      color: orange;
+      font-weight: bold;
+    }
+    .black {
+      color: black;
+      font-weight: bold;
+    }
+    
+    </style>
+
+</head>
+<body>
+    <h1 id="head">🌐 Welcome to web page</h1>
+    <div id="head2">
+        <h2>Welcome to My website</h2>
+        <h3>This is a sample template designed using HTML, tables and forms</h3>
+    </div>
+    <table width="100%" class="card">
+        <tr>
+            <!-- About Us -->
+            <td id="td1">
+                <h2>About Us</h2>
+                <p>
+                    We provide top-notch services to our
+                    clients and help them online.<br>
+                    Feel free to contact us through the form provided.
+                </p>
+            </td>
+
+            <!-- Contact Us -->
+            <td id="td2">
+                <h2>Contact Us</h2>
+                <form>
+                     <input type="text" id="name" placeholder="Enter your name"><br><br>
+                     <input type="email" id="email" placeholder="Enter your Email"><br><br>
+                     
+                     <select id="services" >
+                        <option value="" disabled selected hidden>-- Select Service --</option>
+                        <option value="Hr">HR</option>
+                        <option value="Products">Products</option>
+                        <option value="Sale">Sale</option>
+                     </select><br><br>
+
+                    <textarea rows="3" cols="25" placeholder="write a message..."></textarea><br><br>
+                    <input type="submit" id="Submit">
+                </form>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <form action="regform.html">
+  <button type="submit">Back</button>
+</form>
+    <footer>
+    <p>
+      <span class="orange">Terms</span>
+      <span class="black"> | </span>
+      <span class="orange">Conditions</span>
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opulent Bags | Luxury Handbags & Accessories</title>
+    <link rel="stylesheet" href="umar.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a onclick="navigateTo('home')" class="logo">Opulent<span>.</span></a>
+            <ul class="nav-links">
+                <li><a id="nav-home" onclick="navigateTo('home')" class="active">Home</a></li>
+                <li><a id="nav-shop" onclick="navigateTo('shop')">Collections</a></li>
+                <li><a id="nav-story" onclick="navigateTo('story')">Our Story</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a onclick="openConciergeModal()">Bespoke Booking</a> &nbsp;|&nbsp;
+                <a onclick="navigateTo('cart')">Bag (<span id="cart-counter-icon">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="view-home" class="view-section active-view">
+        <section class="hero">
+            <h1>The Art of Elegance</h1>
+            <p>Handcrafted luxury statements designed for the timeless individual.</p>
+            <button onclick="navigateTo('shop')" class="btn-luxury">Explore The Collection</button>
+        </section>
+
+        <section class="section-title">
+            <h2>The Season's Editorial</h2>
+        </section>
+
+        <div class="editorial-row">
+            <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=800&q=80" alt="Exotic Crafting" class="editorial-img">
+            <div class="editorial-text">
+                <h3>Uncompromising Heritage</h3>
+                <p>"Opulence is not about being noticed, it's about being remembered." Each piece is constructed with premium, sustainably sourced materials and completed with custom 24-karat gold plated hardware accent layers engineered to survive generations.</p>
+                <button onclick="navigateTo('shop')" class="btn-luxury">Discover Masterpieces</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="view-shop" class="view-section">
+        <section class="section-title">
+            <h2>The Masterpiece Catalog</h2>
+        </section>
+
+        <div class="collection-layout">
+            <aside class="sidebar-filter">
+                <div class="filter-group">
+                    <h4>Categories</h4>
+                    <label><input type="checkbox" name="cat-filter" value="all" id="cat-all" checked onchange="filterProducts()"> All Configurations</label>
+                    <label><input type="checkbox" name="cat-filter" value="Tote" onchange="filterProducts()"> Elite Totes</label>
+                    <label><input type="checkbox" name="cat-filter" value="Crossbody" onchange="filterProducts()"> Crossbody Luxury</label>
+                    <label><input type="checkbox" name="cat-filter" value="Clutch" onchange="filterProducts()"> Evening Clutches</label>
+                </div>
+            </aside>
+
+            <main class="collection-grid" id="catalog-grid-render">
+                </main>
+        </div>
+    </div>
+
+    <div id="view-detail" class="view-section">
+        <div class="detail-container" id="detail-view-render">
+            </div>
+    </div>
+
+    <div id="view-cart" class="view-section">
+        <section class="section-title">
+            <h2>Your Selection Bag</h2>
+        </section>
+
+        <div class="cart-container" id="cart-modular-wrapper">
+            </div>
+    </div>
+
+    <div id="view-story" class="view-section">
+        <section class="heritage-hero">
+            <h1>The House of Opulent</h1>
+        </section>
+        <section class="heritage-content">
+            <h3>Since 1988</h3>
+            <p>Founded on the historic avenues of Paris, Opulent Bags has remained dedicated to a singular, unwavering mission: creating wearable fine art. Our master artisans train for over a decade before working on our signature leather series.</p>
+            <p>We reject mass production. Each iteration is tracked via numerical assignment sequences, assuring our global collectors absolute exclusivity. When you hold an Opulent creation, you hold decades of passion, discipline, and absolute mastery.</p>
+            <button onclick="openConciergeModal()" class="btn-luxury btn-filled" style="margin-top: 20px;">Book Private Atelier Tour</button>
+        </section>
+    </div>
+
+    <div class="modal-overlay" id="conciergeModal">
+        <div class="modal-wrapper">
+            <button class="modal-close" onclick="closeConciergeModal()">&times;</button>
+            <h3>Atelier Appointment</h3>
+            <p>Request private viewing access or bespoke design consultation</p>
+            
+            <form onsubmit="submitConciergeForm(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" required placeholder="Johnathan Doe">
+                </div>
+                <div class="form-group">
+                    <label>Preferred Salon Location</label>
+                    <select class="form-control">
+                        <option>Paris Flagship (Place Vendôme)</option>
+                        <option>New York Atelier (Fifth Avenue)</option>
+                        <option>Milan Salon (Via Monte Napoleone)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Date</label>
+                    <input type="date" class="form-control" required>
+                </div>
+                <button type="submit" class="btn-luxury btn-filled" style="width: 100%; margin-top: 10px;">Submit Luxury Request</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Boutiques</h3>
+                <ul>
+                    <li><a onclick="openConciergeModal()">Paris Flagship</a></li>
+                    <li><a onclick="openConciergeModal()">New York Atelier</a></li>
+                    <li><a onclick="openConciergeModal()">Milan Salon</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Client Services</h3>
+                <ul>
+                    <li><a onclick="openConciergeModal()">Bespoke Appointments</a></li>
+                    <li><a onclick="navigateTo('shop')">Shipping Configurations</a></li>
+                    <li><a href="#">Care & Restoration</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>The House</h3>
+                <ul>
+                    <li><a onclick="navigateTo('story')">Our Heritage</a></li>
+                    <li><a href="#">Sustainability Standards</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Opulent Bags House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const productsDatabase = [
+            { id: "p1", category: "Tote", title: "The Aurelia Tote", price: 2450, img: "https://images.unsplash.com/photo-1566150905458-1bf1fc15a6a0?auto=format&fit=crop&w=500&q=80", tag: "Signature Edition" },
+            { id: "p2", category: "Crossbody", title: "Monarch Crossbody", price: 1850, img: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=80", tag: "Limited Release" },
+            { id: "p3", category: "Clutch", title: "Nocturne Clutch", price: 1200, img: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80", tag: "Evening Collection" },
+            { id: "p4", category: "Tote", title: "The Sovereign Satchel", price: 3100, img: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=500&q=80", tag: "Masterpiece Tier" },
+            { id: "p5", category: "Crossbody", title: "Seraphina Pochette", price: 1450, img: "https://images.unsplash.com/photo-1524498250428-ec496f0476c4?auto=format&fit=crop&w=500&q=80", tag: "New Arrival" },
+            { id: "p6", category: "Clutch", title: "Elysian Minaudière", price: 1950, img: "https://images.unsplash.com/photo-1566150905458-1bf1fc15a6a0?auto=format&fit=crop&w=500&q=80", tag: "Exotics Line" }
+        ];
+
+        let globalCart = [
+            { productId: "p1", quantity: 1 }
+        ];
+
+        function navigateTo(viewId) {
+            const views = document.querySelectorAll('.view-section');
+            views.forEach(v => v.classList.remove('active-view'));
+
+            const navLinks = document.querySelectorAll('.nav-links a');
+            navLinks.forEach(link => link.classList.remove('active'));
+
+            document.getElementById('view-' + viewId).classList.add('active-view');
+            
+            const targetedNavLink = document.getElementById('nav-' + viewId);
+            if (targetedNavLink) targetedNavLink.classList.add('active');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            if(viewId === 'shop') renderCatalogGrid(productsDatabase);
+            if(viewId === 'cart') renderCartScreen();
+        }
+
+        function renderCatalogGrid(productsArray) {
+            const container = document.getElementById('catalog-grid-render');
+            container.innerHTML = "";
+            
+            productsArray.forEach(product => {
+                container.innerHTML += `
+                    <div class="product-card">
+                        <div class="product-img-container" onclick="renderDetailedProductScreen('${product.id}')">
+                            <img src="${product.img}" class="product-img" alt="${product.title}">
+                        </div>
+                        <span class="product-tag">${product.tag}</span>
+                        <h3 class="product-title">${product.title}</h3>
+                        <div class="product-price">$${product.price.toLocaleString()}</div>
+                        <button class="btn-luxury" onclick="renderDetailedProductScreen('${product.id}')">Examine Details</button>
+                    </div>
+                `;
+            });
+        }
+
+        function filterProducts() {
+            const checkedBoxes = document.querySelectorAll('input[name="cat-filter"]:checked');
+            let selectedValues = Array.from(checkedBoxes).map(cb => cb.value);
+
+            if (selectedValues.includes('all') || selectedValues.length === 0) {
+                renderCatalogGrid(productsDatabase);
+            } else {
+                const filtered = productsDatabase.filter(p => selectedValues.includes(p.category));
+                renderCatalogGrid(filtered);
+            }
+        }
+
+        function renderDetailedProductScreen(productId) {
+            const product = productsDatabase.find(p => p.id === productId);
+            if(!product) return;
+
+            const container = document.getElementById('detail-view-render');
+            container.innerHTML = `
+                <div class="detail-gallery">
+                    <img src="${product.img}" alt="${product.title}">
+                </div>
+                <div class="detail-info">
+                    <span class="detail-brand">Opulent Atelier</span>
+                    <h1 class="detail-title">${product.title}</h1>
+                    <div class="detail-price">$${product.price.toLocaleString()}</div>
+                    
+                    <p class="detail-desc">
+                        Constructed by hand over a cycle of 48 working hours, this configuration boasts unmatched structure precision. Complemented with a unique serial stamp registration certificate, Italian velvet interior boundaries, and gold-plated protective feet hardware.
+                    </p>
+
+                    <ul class="specs-list">
+                        <li>100% Top-tier Grain Sustainable Leather assembly</li>
+                        <li>Polished 24k Gold electroplated structural hardware finishes</li>
+                        <li>Dimensions: 32cm W x 25cm H x 12cm D</li>
+                        <li>Includes custom plush linen dust protection shroud</li>
+                    </ul>
+
+                    <button class="btn-luxury btn-filled" onclick="addItemToCartState('${product.id}')" style="padding: 18px;">Acquire to Luxury Bag</button>
+                    <a onclick="navigateTo('shop')" style="text-align: center; margin-top: 25px; font-family: sans-serif; font-size: 11px; color: var(--muted-gray); cursor:pointer; text-transform: uppercase; letter-spacing: 2px;">&larr; Return to Catalog Space</a>
+                </div>
+            `;
+            navigateTo('detail');
+        }
+
+        function addItemToCartState(productId) {
+            const existingCartIndex = globalCart.findIndex(item => item.productId === productId);
+            if(existingCartIndex > -1) {
+                globalCart[existingCartIndex].quantity += 1;
+            } else {
+                globalCart.push({ productId: productId, quantity: 1 });
+            }
+            updateGlobalIconCounters();
+            navigateTo('cart');
+        }
+
+        function updateCartQuantity(productId, newQty) {
+            const index = globalCart.findIndex(item => item.productId === productId);
+            if(index > -1 && newQty > 0) {
+                globalCart[index].quantity = parseInt(newQty);
+                renderCartScreen();
+                updateGlobalIconCounters();
+            }
+        }
+
+        function removeCartItem(productId) {
+            globalCart = globalCart.filter(item => item.productId !== productId);
+            renderCartScreen();
+            updateGlobalIconCounters();
+        }
+
+        function updateGlobalIconCounters() {
+            const totalCount = globalCart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cart-counter-icon').innerText = totalCount;
+        }
+
+        function renderCartScreen() {
+            const wrapper = document.getElementById('cart-modular-wrapper');
+            if(globalCart.length === 0) {
+                wrapper.innerHTML = `
+                    <div class="empty-cart-message">
+                        <p>"Your collection pipeline remains unselected."</p>
+                        <button onclick="navigateTo('shop')" class="btn-luxury">Browse Acquisitions</button>
+                    </div>
+                `;
+                return;
+            }
+
+            let tableHTML = `
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Item Description</th>
+                            <th>Quantity</th>
+                            <th style="text-align: right;">Value Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            let absoluteFinancialTotal = 0;
+
+            globalCart.forEach(cartLine => {
+                const product = productsDatabase.find(p => p.id === cartLine.productId);
+                if(product) {
+                    const lineValue = product.price * cartLine.quantity;
+                    absoluteFinancialTotal += lineValue;
+                    tableHTML += `
+                        <tr>
+                            <td>
+                                <div class="cart-item">
+                                    <img src="${product.img}" class="cart-item-img" alt="">
+                                    <div>
+                                        <h4 class="cart-item-name">${product.title}</h4>
+                                        <p style="font-size: 12px; color: var(--gold);">${product.tag}</p>
+                                        <button class="btn-remove" onclick="removeCartItem('${product.id}')">Relinquish Item</button>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <input type="number" class="qty-input" value="${cartLine.quantity}" min="1" onchange="updateCartQuantity('${product.id}', this.value)">
+                            </td>
+                            <td style="text-align: right; font-weight: bold;">$${lineValue.toLocaleString()}</td>
+                        </tr>
+                    `;
+                }
+            });
+
+            tableHTML += `
+                    </tbody>
+                </table>
+                <div class="cart-summary">
+                    <div class="summary-row"><span>Secure White-glove Courier Delivery</span> <span style="color:var(--dark-charcoal)">Complimentary</span></div>
+                    <div class="summary-row summary-total"><span>Investment Total:</span> <span>$${absoluteFinancialTotal.toLocaleString()}</span></div>
+                    <button class="btn-luxury btn-filled" onclick="triggerCheckoutAlert()" style="margin-top: 25px; width: 100%; padding: 16px;">Initiate Secure Private Courier Checkout</button>
+                </div>
+            `;
+
+            wrapper.innerHTML = tableHTML;
+        }
+
+        function triggerCheckoutAlert() {
+            alert('Your parameters have been secured. An elite House Concierge will contact you within 15 minutes to finalize secure delivery authorization.');
+        }
+
+        function openConciergeModal() {
+            document.getElementById('conciergeModal').classList.add('active-modal');
+        }
+
+        function closeConciergeModal() {
+            document.getElementById('conciergeModal').classList.remove('active-modal');
+        }
+
+        function submitConciergeForm(e) {
+            e.preventDefault();
+            alert('Your priority reservation is registered. Our Private Office management will issue an encryption verification token shortly via your coordinates.');
+            closeConciergeModal();
+        }
+
+        window.onload = function() {
+            updateGlobalIconCounters();
+        };
+    </script>
+</body>
+</html>

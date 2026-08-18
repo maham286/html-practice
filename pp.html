@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideal Bakery</title>
+  <link rel="stylesheet" href="hi.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🥖 Ideal Bakery</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Freshly Baked Everyday</h1>
+    <p>Delicious breads, cakes, and pastries made with love ❤️</p>
+    <a href="#order" class="btn">Place Your Order</a>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?bread" alt="Bread">
+        <h3>Bread</h3>
+        <p>White, Brown, Multigrain</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?cake" alt="Cake">
+        <h3>Cakes</h3>
+        <p>Birthday, Wedding, Customized</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?pastry" alt="Pastry">
+        <h3>Pastries</h3>
+        <p>Cream, Chocolate, Fruit</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?cookies" alt="Cookies">
+        <h3>Cookies</h3>
+        <p>Chocolate Chip, Oatmeal, Butter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="order">
+    <h2>Place Your Order</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="product">Select Product</label>
+      <select id="product">
+        <option>Bread</option>
+        <option>Cake</option>
+        <option>Pastries</option>
+        <option>Cookies</option>
+        <option>Doughnuts</option>
+      </select>
+
+      <label for="qty">Quantity</label>
+      <input type="number" id="qty" min="1" value="1">
+
+      <label for="address">Delivery Address</label>
+      <textarea id="address" placeholder="Enter address"></textarea>
+
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At Ideal Bakery, we bake fresh breads, cakes, and pastries daily.  
+      Our skilled bakers and decorators ensure top quality, hygiene, and delicious taste.  
+      We also provide custom cakes, home delivery, and loyalty discounts for our valued customers.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Lahore, Pakistan</p>
+    <p>📞 Phone: +92 300 1234567</p>
+    <p>📧 Email: info@idealbakery.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ideal Bakery. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

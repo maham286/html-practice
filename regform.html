@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register form</title>
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+    <h1>Sign up</h1>
+    <h3>Please fill this form to ceate an account</h3>
+    <!-- <label for="name">Name</label> -->
+    <div>
+        Name:<input type="text" name="myname" id="Name">
+    </div>
+    <br>
+
+    <!-- <label for="email">Email</label> -->
+    <div>
+        Email:<input type="email" name="myemai" id="Email">
+    </div>
+    <br>
+
+    <!-- <label for="password">Password</label> -->
+    <div>
+        Password:<input type="password" name="mypassword" id="Password">
+    </div>
+    <br>
+
+    <!-- <label for="gender">Gender</label> -->
+    <div>
+        Gender:
+        Male<input type="radio" name="gender" id="gender">
+        FeMale<input type="radio" name="gender" id="gender">
+        Others<input type="radio" name="gender" id="gender">
+    </div>
+    <br>
+
+    <div>
+        <input type="text" width="10px">
+        <br>
+        Subscribe to newsletter <input type="checkbox">
+    </div>
+    <br>
+
+    <div>
+            Date <input type="date" name="mydate">
+        </div>
+         <br>
+
+    <!-- <label for="country">Select Country</label> -->
+<div>
+    Country:
+    <select name="mycountry" id="country">
+
+        <option value="pak">Pakistan</option>
+        <option value="ind">India</option>
+        <option value="aust">Austrelia</option>
+        <option value="Am">America</option>
+        <option value="Om">Oman</option>
+        <option value="In">Indonesia</option>
+        <option value="Fr">France</option>
+        <option value="NZ">New Zealand</option>
+        <option value="UAE">UAE</option>
+        <option value="Eng" selected>England</option>
+        <option value="other">Others</option>
+    </select>
+</div>
+<br>
+<div>
+     Message: <br><textarea name="mytext" id="msg" placeholder="enter a message" cols="30" rows="8"></textarea>
+</div>
+<br>
+
+<div >
+    <input type="submit" name="sub" id="Submit">
+</div>
+<br>
+
+<div >
+    <input type="reset" name="reset" id="Reset">
+</div>
+<br><br>
+<form action="web.html">
+  <button type="submit">Next</button >
+</form>
+
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideal Bakery</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header, footer { background: #c0392b; color: white; padding: 20px; }
+    nav a { margin: 0 10px; color: white; text-decoration: none; }
+    section { padding: 40px; }
+    .container { max-width: 1100px; margin: auto; }
+    .hero { background: #f8f8f8; text-align: center; padding: 80px 20px; }
+    .hero h2 { font-size: 2.5rem; margin-bottom: 10px; }
+    .grid { display: grid; gap: 20px; }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 20px; text-align: center; }
+    img { max-width: 100%; border-radius: 8px; }
+    form input, form textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 10px 20px; background: #c0392b; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #a93226; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Ideal Bakery</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#custom">Custom Orders</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Freshly Baked Daily with Love</h2>
+    <p>Premium quality breads, cakes, and pastries made from the finest ingredients</p>
+    <button>View Our Products</button>
+    <button>Place Custom Order</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2>Our Bakery Story</h2>
+    <div class="grid grid-2">
+      <div>
+        <p>At Ideal Bakery, we've been crafting delicious baked goods with passion and precision since 2010.</p>
+        <p>We believe in using only the finest ingredients, strict hygiene standards, and providing exceptional service.</p>
+      </div>
+      <div>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/06637a73-f03a-4bdd-8410-4bd27e12ac84.png" alt="Bakery Interior">
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="container">
+    <h2>Our Products</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Fresh Breads</h3>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ee727fea-2287-4986-9b89-d6dbff1ae006.png" alt="Breads">
+        <p>White, brown, multigrain, and specialty breads baked daily.</p>
+      </div>
+      <div class="card">
+        <h3>Celebration Cakes</h3>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bbab2c42-26c3-4a45-b6fb-106fc96dd068.png" alt="Cakes">
+        <p>Birthday, wedding, and custom cakes for all occasions.</p>
+      </div>
+      <div class="card">
+        <h3>Pastries</h3>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eef637a5-6174-47d5-8259-ff9d6475dfc8.png" alt="Pastries">
+        <p>Croissants, cookies, muffins, pies, and doughnuts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Orders -->
+  <section id="custom" class="container">
+    <h2>Custom Orders</h2>
+    <p>Request your personalized cakes and baked goods here:</p>
+    <form onsubmit="alert('Your custom order has been submitted! We will contact you shortly.'); return false;">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="text" name="contact" placeholder="Contact Info" required>
+      <input type="text" name="occasion" placeholder="Occasion">
+      <textarea name="description" placeholder="Order Details" required></textarea>
+      <input type="date" name="deliveryDate">
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container">
+    <h2>Visit Us</h2>
+    <p><strong>Address:</strong> 123 Bakery Street, City Center</p>
+    <p><strong>Hours:</strong> Mon-Sat 7AM-9PM, Sun 8AM-8PM</p>
+    <p><strong>Phone:</strong> (123) 456-7890</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2024 Ideal Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
